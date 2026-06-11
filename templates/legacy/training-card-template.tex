@@ -1,0 +1,151 @@
+% ═══════════════════════════════════════════════════════════════════
+% ADHD-Freundliche Schwimm-Trainingskarte für Beckenrand
+% A6-Format (105mm × 148mm, wie Taschenformat)
+% Farbenblind-sicher: Starke Kontraste, Symbole, Nummern
+% Wasserfest durch Klarsichtfolie nutzbar
+% ═══════════════════════════════════════════════════════════════════
+
+\documentclass[a6paper, 11pt]{article}
+\usepackage[margin=4mm, top=5mm, bottom=5mm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[german]{babel}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{anyfontsize}
+\usepackage{array}
+\usepackage{amssymb}
+\usepackage{fontawesome5}
+
+\usetikzlibrary{shapes, arrows, positioning}
+
+% ─── Farben: Farbenblind-sicher ──────────────────────────────────
+\definecolor{darkblue}{RGB}{25,45,85}      % Dunkelblau (lesbar, kontraststark)
+\definecolor{brightyellow}{RGB}{255,204,0} % Leuchtgelb (hoher Kontrast)
+\definecolor{white}{RGB}{255,255,255}
+\definecolor{lightgray}{RGB}{245,245,245}
+\definecolor{darktext}{RGB}{20,20,20}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\newcommand{\workoutcard}[7]{%
+  % #1 = Workout-Index
+  % #2 = Titel (kurz)
+  % #3 = Distanz (z.B. "3000m")
+  % #4 = Dauer (z.B. "1h28")
+  % #5 = Zone (z.B. "GA1")
+  % #6 = Quote-Text
+  % #7 = Segmente (z.B. "\segment{1}{300m}{locker ein}{...}")
+  
+  \begin{tikzpicture}[remember picture, overlay]
+    % ─── Hintergrund: Weiß mit dunkler Umrahmung ───────────────
+    \fill[white] (current page.south west) rectangle (current page.north east);
+    \draw[darkblue, line width=2.5pt] (current page.south west) rectangle (current page.north east);
+    
+    % ─── Header-Bar: Darauf-Kontrast ──────────────────────────
+    \fill[darkblue] (current page.north west) rectangle ([yshift=-18mm]current page.north east);
+    \node[anchor=north west, inner sep=3mm, text=white] at (current page.north west) {
+      \fontsize{28}{30}\selectfont\bfseries #1
+    };
+    \node[anchor=north east, inner sep=3mm, text=brightyellow] at (current page.north east) {
+      \fontsize{10}{12}\selectfont\bfseries #5
+    };
+    
+    % ─── Workout-Titel ────────────────────────────────────────
+    \node[anchor=west, inner sep=2mm, text width=95mm, text=darktext] at ([yshift=-20mm]current page.north west) {
+      \fontsize{13}{15}\selectfont\bfseries #2
+    };
+    
+    % ─── Metadaten-Reihe: Distanz | Dauer ────────────────────
+    \node[anchor=west, inner sep=1mm, text=darkblue] at ([yshift=-31mm]current page.north west) {
+      \fontsize{10}{12}\selectfont\bfseries #3 \quad \textbf{·} \quad #4
+    };
+  \end{tikzpicture}
+  
+  % ─── Inhalt: Segmente (kompakt, nummeriert) ──────────────────
+  \vspace{22mm}
+  {
+    \fontsize{9}{11}\selectfont
+    \color{darktext}
+    #7
+  }
+  
+  % ─── Footer: Quote (Motivation) ──────────────────────────────
+  \vspace{2mm}
+  \noindent\hrulefill\\[-2mm]
+  \vspace{1mm}
+  {
+    \fontsize{8}{9}\selectfont
+    \textit{\textcolor{darkblue}{#6}}
+  }
+}
+
+\newcommand{\segment}[4]{%
+  % #1 = Segmentnummer
+  % #2 = Distanz
+  % #3 = Beschreibung
+  % #4 = Pause (optional)
+  
+  \noindent\makebox[8mm][l]{\textbf{\textcolor{darkblue}{#1.}}} %
+  \makebox[25mm][l]{\textbf{#2}} %
+  \makebox[60mm][l]{#3} %
+  \ifthenelse{\equal{#4}{}}{}{%
+    \textcolor{darkblue}{\small P: #4}%
+  }\\[2pt]
+}
+
+\newcommand{\sectionheader}[1]{%
+  {\fontsize{9}{10}\selectfont\textbf{\textcolor{darkblue}{▼ #1}}}\\[1mm]
+}
+
+\begin{document}
+
+% ═══════════════════════════════════════════════════════════════════
+% BEISPIEL: RESTDAY SET
+% ═══════════════════════════════════════════════════════════════════
+
+\workoutcard{56}{RESTDAY SET}{3000m}{1h 28min}{Restday}{%
+  Rest days are not lazy days — they're when your body says thank you.
+}{%
+  \sectionheader{Einschwimmen}
+  \segment{1}{300m}{Kraul locker, alle Lagen}{20s}
+  
+  \sectionheader{Technik}
+  \segment{2}{6×100m}{50m Übung + 50m Kraul locker}{15s}
+  
+  \sectionheader{Ausdauer}
+  \segment{3}{4×200m}{Kraul GA1 — gleichmässig}{20s}
+  \segment{4}{4×150m}{Kraul + Steigerung}{15s}
+  
+  \sectionheader{Kraft}
+  \segment{5}{4×100m}{Kraul-Arme mit Paddles}{15s}
+  
+  \sectionheader{Ausschwimmen}
+  \segment{6}{300m}{Kraul locker, alle Lagen}{}
+}
+
+\clearpage
+
+% ═══════════════════════════════════════════════════════════════════
+% BEISPIEL: VO2MAX SPRINT
+% ═══════════════════════════════════════════════════════════════════
+
+\workoutcard{61}{VO2MAX SPRINT}{3000m}{1h}{VO2max}{%
+  Go as fast as you can — then go faster.
+}{%
+  \sectionheader{Einschwimmen}
+  \segment{1}{600m}{Locker einschwimmen}{—}
+  
+  \sectionheader{Vorbereitung}
+  \segment{2}{6×50m}{Beine mit Brett: 25 Sprint + 25 locker}{30s}
+  \segment{3}{4×25m}{Kraul mit Flossen, progressiv gesteigert}{30s}
+  
+  \sectionheader{Sprint-Sets}
+  \segment{4}{3×(8×50m)}{6x Sprint + 2x locker pro Serie}{10s/50s}
+  
+  \sectionheader{Ausschwimmen}
+  \segment{5}{400m}{Locker, Erholung}{}
+  \segment{6}{300m}{Ausschwimmen, alle Lagen}{}
+}
+
+\end{document}

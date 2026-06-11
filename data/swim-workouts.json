@@ -1,0 +1,614 @@
+[
+  {
+    "index": 1,
+    "title": "*GA 1 2x1000 straight",
+    "sport": "Schwimmen",
+    "duration": "1h 55min",
+    "distance_raw": "3900m",
+    "distance_clean": "3900m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n600 EIN Flossen jede 3. Bahn Rücken\n12x50 Kraul jeder 3. \"mit Zug\" also schnell (keine Sprint) über hohe Frequenz\n100m easy\n2x1000 Kraul GA1 1. Kr, 2. Kraul Arme ggf Fingerpaddles\n100 easy\n4x50 Kraul 10 Züge voll (ohne Atmung) Rest der 50 easy\n300 AUS"
+  },
+  {
+    "index": 2,
+    "title": "*GA1 20x100",
+    "sport": "Schwimmen",
+    "duration": "1h 43min",
+    "distance_raw": "3400m",
+    "distance_clean": "3400m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n600 Ein Flossen jede 3. Bahn Rücken\n6x50 Kraul 10Züge voll Rest easy\n20x100 Kraul GA1\n1.-5./16.-20. Kraul, 6.-10- Kraul Arme. 11.-15. Kraul Arme Fingerpaddles\n100 easy\n4x50 Kraul 10Züge voll Rest easy\n200 AUS"
+  },
+  {
+    "index": 3,
+    "title": "*GA1 8x400 mixed",
+    "sport": "Schwimmen",
+    "duration": "2h 07min",
+    "distance_raw": "4400m",
+    "distance_clean": "4400m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400 EIN\n6x50 Kraul 25 Steigerung auf max/25 easy\n8 x 400 Kraul GA1: 1./5. Kraul 3er und 5er Zug im Wechsel\n2./6. Kraul Arme\n3./7. Kraul Arme Fingerpaddles\n4./8. Flossen Rücken/Kraul 50er Wechsel\n100 easy\n4x50 Kraul 25 Steigerung auf max/25 easy\n200 AUS"
+  },
+  {
+    "index": 4,
+    "title": "*GA1 Set kurz mit kurzen Sprints",
+    "sport": "Schwimmen",
+    "duration": "1h 13min",
+    "distance_raw": "2500m",
+    "distance_clean": "2500m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 Einschwimmen,\n4x50: gerade Bahnen Beine, ungerade Bahnen 25 Technik Übungen/25 Kraul mit Steigerung\n300 Kraul im Grundlagenausdauerbereich 1\n4x50: 1 Durchgang von (25 schnell hohe Frequenz 95%/25 locker, 25 locker/25 schnell hohe Frequenz 95%, 50 locker, 50 schnell hohe Frequenz 95%) Pause: 15 Sekunden\n300 Rücken-Kraul mit Flossen locker\n4x50: 1 Durchgang von (25 schnell hohe Frequenz 95%/25 locker, 25 locker/25 schnell hohe Frequenz 95%, 50 locker, 50 schnell hohe Frequenz 95%) Pause: 15 Sekunden\n300 Kraul Arme mit Paddles im Grundlagenausdauerbereich 1\n4x50: 1 Durchgang von (25 schnell hohe Frequenz 95%/25 locker, 25 locker/25 schnell hohe Frequenz 95%, 50 locker, 50 schnell hohe Frequenz 95%) Pause: 15 Sekunden\n300 Kraul im Grundlagenausdauerbereich 1\n200 Ausschwimmen"
+  },
+  {
+    "index": 5,
+    "title": "*GA1 Set mit kurzen Sprints",
+    "sport": "Schwimmen",
+    "duration": "1h 48min",
+    "distance_raw": "3600m",
+    "distance_clean": "3600m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n600 Einschwimmen,\n8x50: gerade Bahnen Beine, ungerade Bahnen 25 Technik Übungen/25 Kraul mit Steigerung\n300 Kraul im Grundlagenausdauerbereich 1\n8x50: 2 Durchgänge von (25 schnell hohe Frequenz 95%/25 locker, 25 locker/25 schnell hohe Frequenz 95%, 50 locker, 50 schnell hohe Frequenz 95%) Pause: 15 Sekunden\n300 Rücken-Kraul mit Flossen locker\n8x50: 2 Durchgänge von (25 schnell hohe Frequenz 95%/25 locker, 25 locker/25 schnell hohe Frequenz 95%, 50 locker, 50 schnell hohe Frequenz 95%) Pause: 15 Sekunden\n300 Kraul Arme mit Paddles im Grundlagenausdauerbereich 1\n8x50: 2 Durchgänge von (25 schnell hohe Frequenz 95%/25 locker, 25 locker/25 schnell hohe Frequenz 95%, 50 locker, 50 schnell hohe Frequenz 95%) Pause: 15 Sekunden\n300 Kraul im Grundlagenausdauerbereich 1\n200 Ausschwimmen"
+  },
+  {
+    "index": 6,
+    "title": "*GA1/GA2 Wechsel",
+    "sport": "Schwimmen",
+    "duration": "1h 28min",
+    "distance_raw": "3000m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 Meter Einschwimmen\n8x50 Meter wechselnd schnelles und lockeres Tempo. Pause: 20 Sekunden nach schnellen Läufen und 15 Sekunden nach lockeren Läufen.\n100 Meter leichtes Schwimmen\n10x100 Meter wechselnd schnelles und lockeres Tempo. Pause: 20 Sekunden nach schnellen Läufen und 15 Sekunden nach lockeren Läufen.\n400 Meter Kraulen mit Armtechnik und Fingerpaddles im lockeren Tempo\n8x50 Meter wechselnd schnelles und lockeres Tempo. Pause: 20 Sekunden nach schnellen Läufen und 15 Sekunden nach lockeren Läufen.\n200 Meter Ausschwimmen (50 Meter Rückenschwimmen und 50 Meter Kraulen)"
+  },
+  {
+    "index": 7,
+    "title": "*KA Set Widerstand",
+    "sport": "Schwimmen",
+    "duration": "1h 47min",
+    "distance_raw": "3500m",
+    "distance_clean": "3500m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400m Einschwimmen\n6x50m: 10 Züge voll/Rest locker, P:30sec,\n6x150m Kraul-Arme mit Widerstandshose/Fallschirm + Fingerpaddles, P:20sec,\n4x25m Sculling, P:15sec,\n6x100m Kraul-Arme mit Paddles, P:20sec,\n4x25m Sculling, P:15sec,\n6x50m mit Fußfessel, P:20sec,\n300m Kraul GA1,\n4x50m: 10 Züge voll/Rest locker,\n200m Ausschwimmen."
+  },
+  {
+    "index": 8,
+    "title": "*Kurzes Restday Set",
+    "sport": "Schwimmen",
+    "duration": "1h 06min",
+    "distance_raw": "2200m",
+    "distance_clean": "2200m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 Meter Einschwimmen, P:20\n6x50 Meter Kraul: 25 Meter Technikübung, 25 Meter locker, P:15\n4x150 Meter Kraul: 100 Meter locker, 50 Meter Steigerung, P:20\n4x100 Meter Kraul: 50 Meter Steigerung, 50 Meter locker, P:15\n6x50 Meter Kraul-Arme mit Paddles locker, P:15\n200 Meter Ausschwimmen"
+  },
+  {
+    "index": 9,
+    "title": "*Raceprep 9x100 1-3 gesteigert, 600 GA1",
+    "sport": "Schwimmen",
+    "duration": "1h 04min",
+    "distance_raw": "2200m",
+    "distance_clean": "2200m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\nDie Serie heute dient der Raceprep. Wollte am WE mit Neo geschwommen werden und das Becken ist nicht zu warm, dann kannst Du die Serie gerne auch im Neo schwimmen. Versuche die 9x100 um die Racepace so zu treffen, das im Wechsel 100 knapp unter Racepace, 100 Racepace und 100 knapp schneller als Racepace geschwommen werden.\n300 EIN\n6x50 10Züge voll Rest easy\n3 x 3x100 1.-3. gesteigert\n100 easy\n400 Kr GA1\n200 AUS"
+  },
+  {
+    "index": 10,
+    "title": "1.5k Race",
+    "sport": "Schwimmen",
+    "duration": "0h 37min",
+    "distance_raw": "1500m",
+    "distance_clean": "1500m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\nWenn Du noch eine Olympische Distanz absolvierst, dann deine gewohnte Warmup Routine (wenn möglich kurzes Einlaufen von 10min, um den Kreislauf in Schwung zu bringen), dann Mobility und Erwärmung des Oberkörpers, bei hohen Wassertemperaturen auch kurzes Einschwimmen mit 2-3 kurzen Antritten von 10-12 Zügen) und rechtzeitig an den Start begeben.\nWenn Du kein Test-Race mehr in deiner Jahresplanung hast, dann absolviere einen Testday. Entweder 1900 m Openwater wie unter Racebedingungen oder Schwimmen im Becken."
+  },
+  {
+    "index": 11,
+    "title": "1.9k Race",
+    "sport": "Schwimmen",
+    "duration": "0h 47min",
+    "distance_raw": "1900m",
+    "distance_clean": "1900m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\nWenn Du noch eine 70.3 Distanz absolvierst, dann deine gewohnte Warmup Routine (wenn möglich kurzes Einlaufen von 10min, um den Kreislauf in Schwung zu bringen), dann Mobility und Erwärmung des Oberkörpers, bei hohen Wassertemperaturen auch kurzes Einschwimmen mit 2-3 kurzen Antritten von 10-12 Zügen) und rechtzeitig an den Start begeben.\nWenn Du kein Test-Race mehr in deiner Jahresplanung hast, dann absolviere einen Testday. Entweder 1900 m Openwater wie unter Racebedingungen oder Schwimmen im Becken:\n500 Warmup\n4x50m: 10 Züge voll Rest easy P20sec\n10x100 Racepace P10sec\n1000m oberes GA1 P30sec\n5x100m Racepace P15sec\n200 AUS"
+  },
+  {
+    "index": 12,
+    "title": "3.8k Race",
+    "sport": "Schwimmen",
+    "duration": "1h 35min",
+    "distance_raw": "3800m",
+    "distance_clean": "3800m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\nWenn Du eine Langdistanz absolvierst, dann deine gewohnte Warmup Routine (wenn möglich kurzes Einlaufen von 10min, um den Kreislauf in Schwung zu bringen), dann Mobility und Erwärmung des Oberkörpers, bei hohen Wassertemperaturen auch kurzes Einschwimmen mit 2-3 kurzen Antritten von 10-12 Zügen) und rechtzeitig an den Start begeben."
+  },
+  {
+    "index": 13,
+    "title": "CSS Test",
+    "sport": "Schwimmen",
+    "duration": "1h 12min",
+    "distance_raw": "2500m",
+    "distance_clean": "2500m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n200m Einschwimmen\n8x50m (25m technische Übung + 25m locker) mit 30'' Pause\n(1. und 5. Bahn: einarmig rechts, 2. und 6. Bahn: einarmig links, 3. und 7. Bahn: Abschlag vorne, 4. und 8. Bahn: Achselzüge)\n4x50m (25m progressiv + 25m locker) mit 30'' Pause\n100m locker schwimmen\n400m Maximalsprint\n10min locker schwimmen (circa 300m)\n200m Maximalsprint\n100m locker schwimmen\n400m Kraul Arme mit Pullbuoy in moderater Intensität (GA1)\n200m Ausschwimmen"
+  },
+  {
+    "index": 14,
+    "title": "EB/Schwelle \"8x50, 5x100, 8x50“ 3200m 1:05h",
+    "sport": "Schwimmen",
+    "duration": "1h 39min",
+    "distance_raw": "3200m",
+    "distance_clean": "3200m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400 EIN 88%\n4x100m Schnorchel/Fins: 50 Abschlag/50 Kraul Steigerung P:20“ 92%\n8x50 Kraul GA2 P:30sec 100%\n200 Kraul Arme easy 92%\n5x100 Kraul GA2 P:30sec 100%\n200 Flossen 50Rücken/50Kraul easy 92%\n8x50 Kraul GA2 P:30sec 100%\n200 Kraul Arme Paddles 95%\n100easy 88%\n4x50 Kraul 10Züge voll Rest easy P:20sec 120%/88%\n200 AUS 88%"
+  },
+  {
+    "index": 15,
+    "title": "GA1 + „Funky Funk Set“ 4000m 1:20h",
+    "sport": "Schwimmen",
+    "duration": "1h 58min",
+    "distance_raw": "4000m",
+    "distance_clean": "4000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300ein 88%\n4x100 (KraulBeine, Kraul Technik, Kraul Steigerung) P:20sec 92%\n100-200-300-400 Kraul P:20sec 92%\n500-400-300-200-100 Kraul Arme P:20sec 92%\n12 x 50 jeder 3. \"easyspeed\" @1min 92% + 100%\n200 Aus 88%"
+  },
+  {
+    "index": 16,
+    "title": "GA1 + „Noosa Spezial“ 3500m 1:10h",
+    "sport": "Schwimmen",
+    "duration": "1h 46min",
+    "distance_raw": "3500m",
+    "distance_clean": "3500m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 EIN 88%\n2x(5x50) (3er und 5er-Zug im Wechsel) 92%\n3x (200 P:20\", 4x100 P:15\", 4x50 P:10\") + Serienpause: 30\", 1.+3. Serie Kraul 92%, 2. Serie Kraul Arme Fingerpaddles auf Druck 95%\n2x50 Kraul 10 Züge voll 120%, Rest easy 88%, P:30\"\n200 AUS 88%"
+  },
+  {
+    "index": 17,
+    "title": "GA1 10x100 + 2x400",
+    "sport": "Schwimmen",
+    "duration": "1h 24min",
+    "distance_raw": "2900m",
+    "distance_clean": "2900m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">"
+  },
+  {
+    "index": 18,
+    "title": "GA1 10x200",
+    "sport": "Schwimmen",
+    "duration": "1h 26min",
+    "distance_raw": "2m",
+    "distance_clean": "2000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">"
+  },
+  {
+    "index": 19,
+    "title": "GA1 15x100",
+    "sport": "Schwimmen",
+    "duration": "1h 56min",
+    "distance_raw": "3m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 Meter einschwimmen (je 25 Meter Rücken/Brust/Kraul wechselnd)\n8 Läufe á 50 Meter (12,5 Meter maximaler Sprint + 37,5 Meter locker) mit 30 Sekunden Pause\n4 Läufe á 100 Meter im allgemeinen aeroben Bereich (25 Meter Kraul Steigerung + 50 Meter Kraul im allgemeinen aeroben Bereich + 25 Meter Rücken) mit 30 Sekunden Pause\n20 Läufe á 100 Meter: 1.-5. Kraul, 6.-10. Kraul nur Arme, 11.-15. Kraul nur Arme mit Paddles, jeweils mit 20 Sekunden Pause\n100 Meter locker\n400 Meter mit Flossen (wechselnd 50 Meter Rücken/50 Meter Kraul) locker\n200 Meter ausschwimmen"
+  },
+  {
+    "index": 20,
+    "title": "GA1 600 x 3x200 GA2",
+    "sport": "Schwimmen",
+    "duration": "1h 01min",
+    "distance_raw": "2200m",
+    "distance_clean": "2200m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">"
+  },
+  {
+    "index": 21,
+    "title": "GA1 8x100 + 2x300",
+    "sport": "Schwimmen",
+    "duration": "1h 08min",
+    "distance_raw": "2300m",
+    "distance_clean": "2300m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">"
+  },
+  {
+    "index": 22,
+    "title": "GA1 8x100 + 2x300 + 8x100",
+    "sport": "Schwimmen",
+    "duration": "1h 32min",
+    "distance_raw": "2m",
+    "distance_clean": "2000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">"
+  },
+  {
+    "index": 23,
+    "title": "GA1 8x200",
+    "sport": "Schwimmen",
+    "duration": "1h 09min",
+    "distance_raw": "2400m",
+    "distance_clean": "2400m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">"
+  },
+  {
+    "index": 24,
+    "title": "GA1 8x300: 150m Kraul + 50m Brust oder Rücken",
+    "sport": "Schwimmen",
+    "duration": "1h 39min",
+    "distance_raw": "3400m",
+    "distance_clean": "3400m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">"
+  },
+  {
+    "index": 25,
+    "title": "GA1 KA 2x(500 & 5x100)",
+    "sport": "Schwimmen",
+    "duration": "1h 31min",
+    "distance_raw": "3200m",
+    "distance_clean": "3200m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n1000 Ein 2x(100m Kraul, 100m Kraul Arme PB, 100m Lagen, 100m Kraul Beine, 100m Kraul)\n500m Kraul Paddles + Pullbouy GA1\n5x100 Kraul GA1\n500m Kraul Paddles + Pullbouy GA1\n5x100 Kraul GA1\n200m Aus"
+  },
+  {
+    "index": 26,
+    "title": "GA1 KA 2x500 & 5x100",
+    "sport": "Schwimmen",
+    "duration": "1h 02min",
+    "distance_raw": "2200m",
+    "distance_clean": "2200m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 Ein 100m Kraul, 100m Kraul Arme PB, 100m Lagen, 100m Kraul Beine, 100m Kraul\n500m Kraul Paddles + Pullbouy GA1\n5x100 Kraul GA1\n500m Kraul Paddles + Pullbouy GA1\n200m Aus"
+  },
+  {
+    "index": 27,
+    "title": "GA1 Kurze Treppe 150-100-50",
+    "sport": "Schwimmen",
+    "duration": "1h 02min",
+    "distance_raw": "2m",
+    "distance_clean": "2000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 Einschwimmen unterschiedliche Lagen\n4x50 Kraul mit Pullboye 25 technische Übung/25 Kraul P20sec\n4x50 Kraul Kraulbeine mit Brett P20sec\n4x50 Kraul 10 Züge/12,5 Meter voll ohne Atmung Rest easy P20sec\n150-100-50 Kraul P20sec\n150-100-50 KraulArme mit Pullboye P20sec\n150-100-50 Kraul P20sec\n200 Ausschwimmen Rücken und Kraul im Wechsel"
+  },
+  {
+    "index": 28,
+    "title": "GA1 Pyramide",
+    "sport": "Schwimmen",
+    "duration": "1h 43min",
+    "distance_raw": "3600m",
+    "distance_clean": "3600m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">"
+  },
+  {
+    "index": 29,
+    "title": "GA1 Set mit kurzen Sprints (25m)",
+    "sport": "Schwimmen",
+    "duration": "1h 39min",
+    "distance_raw": "3300m",
+    "distance_clean": "3300m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n600 Einschwimmen, P:30\n8x50: 25 Kraul mit Steigerung, 25 Technikübungen, P:15\n300 Kraul GA1, P: 30\n6x50: 25 schnell, 25 locker, P:15\n300 Rückenschwimmen mit Flossen locker, P:20\n6x50: 25 schnell, 25 locker, P:15\n300 Kraul-Arme mit Paddles GA1, P:20\n6x50: 25 schnell, 25 locker, P:15\n300 Kraul GA1, P:20\n200 Ausschwimmen"
+  },
+  {
+    "index": 30,
+    "title": "GA1 Treppe 100, 200, 300, 400, 500, 12x50 Kraul Arme",
+    "sport": "Schwimmen",
+    "duration": "1h 35min",
+    "distance_raw": "3200m",
+    "distance_clean": "3200m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">"
+  },
+  {
+    "index": 31,
+    "title": "GA1 Treppe 300-200-100",
+    "sport": "Schwimmen",
+    "duration": "1h 36min",
+    "distance_raw": "3m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300m Einschwimmen,\n6x50m: 25m maximaler Sprint/ 25m locker, Pause: 30 Sekunden ,\n4 Serien à (300-200-100) Meter mit Pause: 20 Sekunden nach jedem Schwimmen und 1 Minute nach jeder Serie. 1. und 4. Serie sind Kraulschwimmen in GA1, die 2. Serie ist Kraul Arme in GA1, die 3. Serie: 300m im Wechsel Rücken/Kraul, 200m Kraul Arme mit Paddles, 100m Kraul,\n200m Ausschwimmen."
+  },
+  {
+    "index": 32,
+    "title": "GA1 kurz „Funky Funk Set“ 3500m 1:00h",
+    "sport": "Schwimmen",
+    "duration": "1h 44min",
+    "distance_raw": "3500m",
+    "distance_clean": "3500m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300ein 88%\n4x100 (KraulBeine, Kraul Technik, Kraul Steigerung) P:20sec 92%\n100-200-300-400 Kraul P:20sec 92%\n400-300-200-100 Kraul Arme P:20sec 92%\n12 x 50 jeder 3. \"easyspeed\" @1min 92% + 100%\n200 Aus 88%"
+  },
+  {
+    "index": 33,
+    "title": "GA1 „50 - 100 - 200“. 3400m 1:10h",
+    "sport": "Schwimmen",
+    "duration": "1h 43min",
+    "distance_raw": "3400m",
+    "distance_clean": "3400m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 EIN 88%\n5x50 (3er- & 5er-Zug im Wechsel) P:15sec 92%\n50easy 88%\n12x50 jeder 3. \"easyspeed\"* P10 92%/100%\n8x100 Kraul easy P15 92%\n12x50 jeder 4. \"easyspeed\"* P10 92%/100%\n3x200 Kraul Arme P30 92%\n200 AUS 88%"
+  },
+  {
+    "index": 34,
+    "title": "GA1-EB  „Noosa 15x100“  3100m 1:00h",
+    "sport": "Schwimmen",
+    "duration": "1h 32min",
+    "distance_raw": "3100m",
+    "distance_clean": "3100m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400 EIN 88%\n8x50 band @1:10 95%\n15x100 Kraul:\n3x100 GA1 P:15sec\n1x GA1/2 :10sec 92%/100%\n3x100 GA1 P:15sec\n2x GA1/2 :10sec 92%/100%\n3x100 GA1 P:15sec\n3x GA1/2 :10sec 92%/100%\n100 easy 88%\n(200-150-100-50) Kraul Arme Fingerpaddles P:15sec 95%\n200 AUS 88%"
+  },
+  {
+    "index": 35,
+    "title": "GA1-EB \" 25er + 300“ 3300m 1:10h",
+    "sport": "Schwimmen",
+    "duration": "1h 43min",
+    "distance_raw": "3300m",
+    "distance_clean": "3300m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 EIN 88%\n10x50 (3er- & 5er-Zug im Wechsel) P:15sec 92%\n12x25 jeder 2. \"easyspeed\"* P:10sec 92%/100%\n300 Kraul easy 92%\n12x25 jeder 3. \"easyspeed\"* P:10sec 92%/100%\n300 Kraul Arme easy 92%\n12x25 jeder 4. \"easyspeed\"* P:10sec 92%/100%\n300 Kraul Arme Paddles easy 92%\n100 easy 88%\n4x50 10Züge voll Rest easy @1:10 120%/88%\n200 AUS 88%"
+  },
+  {
+    "index": 36,
+    "title": "GA1-EB \"3 x 400 GA1 + 5x100 GA1-GA2“ 3800m 1:15h",
+    "sport": "Schwimmen",
+    "duration": "1h 50min",
+    "distance_raw": "3750m",
+    "distance_clean": "3750m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n600 EIN Flossen jede 3. Bahn Rücken 88%\n6x50 je 25schnell/25easy und 50easy im Wechsel P15sec 104%/88% + 88%\n3x(400 Kraul Arme Ga1 P30sec 88%\n+ 2x100 Kraul Ga1/2 P10sec 95%\n+ 2x100 Kraul Ga2 P10sec 100%\n+ 100 easy P30sec 88% )\n200 AUS 88%"
+  },
+  {
+    "index": 37,
+    "title": "GA1-EB \"50, 100, 300er“ 3300m 1:10h",
+    "sport": "Schwimmen",
+    "duration": "1h 39min",
+    "distance_raw": "3300m",
+    "distance_clean": "3300m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300-200-100 EIN mit Flossen 88%\n12x50m @60sek - jeder 4. schnell 92%/104%\n9x100 jeder 3. \"easyspeed“ P15sec 92%/100%\n100 easy 88\n3x300 Kraul Arme Paddles P30sec 95%\n200m easy 88%"
+  },
+  {
+    "index": 38,
+    "title": "GA1-EB „Norway Set“ 3200m 1:05h",
+    "sport": "Schwimmen",
+    "duration": "1h 34min",
+    "distance_raw": "3200m",
+    "distance_clean": "3200m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400EIN 88%\n4x50 10 Züge voll Rest easy P:15sec 120%/88%\n8x50 Kraul schnell/locker im Wechsel P15sec 104% + 92%\n400 Kraul GA1 92%\n8x100 Kraul schnell/locker im Wechsel P20sec 104% + 92%\n400 Kraul Arme GA1 92%\n8x50 Kraul schnell/locker im Wechsel P:15sec 120%/88%\n200AUS 88%"
+  },
+  {
+    "index": 39,
+    "title": "GA1-Schwelle 3x3x100m",
+    "sport": "Schwimmen",
+    "duration": "1h 21min",
+    "distance_raw": "2700m",
+    "distance_clean": "2700m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400 Meter Einschwimmen, P:15\n6 x 50 Meter Kraul Beine, P:20\n4 x 50 Meter Kraul: Die ersten 10 Züge voller Einsatz, der Rest locker, P:20\n100 Meter Kraulschwimmen locker, P:15\n3 x 100m 1. GA1 P:20, 2. GA1/2 P:20, 3. Schwelle P:20\n3 x 100m 1. GA1 P:20, 2. GA1/2 P:20, 3. Schwelle P:20\n3 x 100m 1. GA1 P:20, 2. GA1/2 P:20, 3. Schwelle P:20\n100 Meter Kraulschwimmen locker, P:15\n400 Meter Kraul-Arme P15\n300 Meter Ausschwimmen"
+  },
+  {
+    "index": 40,
+    "title": "GA1/GA2 Wechsel",
+    "sport": "Schwimmen",
+    "duration": "1h 26min",
+    "distance_raw": "3m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 Meter Einschwimmen\nAcht Wiederholungen von 50 Metern, abwechselnd schnell und locker. Mach nach jeder schnellen Runde eine Pause von 20 Sekunden und nach jeder lockeren Runde eine Pause von 15 Sekunden.\n100 Meter leichtes Schwimmen\nZehn Wiederholungen von 100 Metern, abwechselnd schnell und locker. Pausiere nach jedem schnellen Durchgang 20 Sekunden und nach jedem lockeren Durchgang 15 Sekunden.\n400 Meter Kraulschwimmen mit den Armen unter Verwendung von Finger-Paddles locker schwimmen.\nWiederhole acht Mal 50 Meter, abwechselnd schnell und locker. Nach jedem schnellen Durchgang machst du eine Pause von 20 Sekunden, nach jedem lockeren Durchgang eine Pause von 15 Sekunden.\nSchwimme 300 Meter zur Erholung aus, indem du 50 Meter Rücken- und 50 Meter Kraulschwimmen machst."
+  },
+  {
+    "index": 41,
+    "title": "GA1/KA: 600 GA1, 3x200 KA",
+    "sport": "Schwimmen",
+    "duration": "1h 02min",
+    "distance_raw": "2200m",
+    "distance_clean": "2200m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\nFokus: Grundlage ausbauen und Kraft entwickeln. Achte trotz der Paddles auf eine saubere Unterwasserphase! Schwimm die 200er nicht zu hart an!"
+  },
+  {
+    "index": 42,
+    "title": "GA115x100  Kr",
+    "sport": "Schwimmen",
+    "duration": "1h 40min",
+    "distance_raw": "3m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 Meter einschwimmen (abwechselnd 25 Meter Rücken, Brust und Kraul)\n8 Serien zu je 50 Meter (12,5 Meter maximaler Sprint und 37,5 Meter locker) mit 30 Sekunden Pause\n4 Serien zu je 100 Meter im aeroben Bereich 1 (25 Meter Kraul Steigerung + 50 Meter Kraul GA1 + 25 Meter Rücken) mit 30 Sekunden Pause\n15 Serien zu je 100 Meter (die ersten 5 Serien Kraul, die nächsten 5 Serien Kraul Arme, die nächsten 5 Serien Kraul Arme mit Paddles) mit 20 Sekunden Pause\n100 Meter locker schwimmen\n400 Meter mit Flossen (abwechselnd 50 Meter Rücken und 50 Meter Kraul) locker\n200 Meter ausschwimmen"
+  },
+  {
+    "index": 43,
+    "title": "GA1: *3x6x100 GA/KA1/Arme, Wasserlage",
+    "sport": "Schwimmen",
+    "duration": "1h 41min",
+    "distance_raw": "3300m",
+    "distance_clean": "3300m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400m einschwimmen\n4 Sätze mit jeweils: 12,5m maximaler Sprint + 37,5m locker, Pause: 30 Sekunden\n100m locker schwimmen\n4 Sätze von 50m Kraulbeine mit Schwimmbrett und Kurzflossen, Pause: 30 Sekunden\n6 Sätze von 100m Kraul im GA1-Bereich\n6 Sätze von 100m Kraularme mit Paddles, im GA1-Bereich, Pause: 20 Sekunden\n6 Sätze von 100m Kraularme im GA1-Bereich, Pause: 20 Sekunden\n200m locker schwimmen\n4 Sätze von 50m Kraulbeine mit Kurzflossen in Seitenlage, Pause: 20 Sekunden\n200m ausschwimmen"
+  },
+  {
+    "index": 44,
+    "title": "GA1: *Pyramide 100, 200, 300, 400, 300, 200, 100,",
+    "sport": "Schwimmen",
+    "duration": "1h 42min",
+    "distance_raw": "3500m",
+    "distance_clean": "3500m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400 Meter Einschwimmen\n4 Sätze je 50 Meter (15 Meter Sprint - 35 Meter locker) mit 20 Sekunden Pause\n4 Sätze je 100 Meter (50 Meter mit Abschlag vorne - 50 Meter Kraul mit starkem Beinschlag und langer Gleitphase) mit 20 Sekunden Pause\nJe 100/200/300/400 Meter Kraul mit 20 Sekunden Pause\nJe 400/300/200/100 Meter Kraularme mit 20 Sekunden Pause\n100 Meter locker schwimmen\n4 Sätze je 50 Meter (15 Meter Sprint - 35 Meter locker) mit 20 Sekunden Pause\n200 Meter Ausschwimmen\nFokus: Grundlagentraining und Technikfokus. Schwimme locker und konzentriert. Schwimme die längeren Intervalle mit der gleichen Pace wie die kurzen Intervalle."
+  },
+  {
+    "index": 45,
+    "title": "GAmix + 1000 „straight“",
+    "sport": "Schwimmen",
+    "duration": "1h 38min",
+    "distance_raw": "3400m",
+    "distance_clean": "3400m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\nSet 1: GAmix + 1000 „straight“\n600 EIN Flossen jeder 3. 50er Rücken 88%\n12x50 jeder 3. \"easyspeed\" also hohe Frequenz aber kein Sprint P15sec 92% + 100%\n1000m Kraul GA1 (wenn möglich 2. Hälfte nicht langsamer werden) 92%\n10x100 Kraul GA 1/2 P10sec 95%\n200 AUS 88%"
+  },
+  {
+    "index": 46,
+    "title": "GAmix + 1000 „straight“",
+    "sport": "Schwimmen",
+    "duration": "1h 38min",
+    "distance_raw": "3400m",
+    "distance_clean": "3400m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\nGAmix + 1000 „straight“ 3400m\n600 EIN Flossen jeder 3. 50er Rücken\n12x50 jeder 3. \"easyspeed\" also hohe Frequenz aber kein Sprint P15sec\n1000m Kraul GA1 (wenn möglich 2. Hälfte nicht langsamer werden)\n10x100 Kaulr GA 1/2 P10sec\n200 AUS"
+  },
+  {
+    "index": 47,
+    "title": "GAmix + „Joburg Spezial“  3000m 1:00h",
+    "sport": "Schwimmen",
+    "duration": "1h 30min",
+    "distance_raw": "3000m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400 EIN 88%\n3 x (4x50* Kraul P:20 sec 104%/88%, 88%/104%, 88%, 104%\n, 4x100 Kraul P:15 sec, 92%\n200Kraul Arme Paddles 95%)\n*1. 25schnell/25locker, 2. 25locker/25schnell, 3.locker, 4.schnell) 45sec Serienpause\n200 AUS 88%"
+  },
+  {
+    "index": 48,
+    "title": "GAmix kurzes „Joburg Spezial“  2000m 1:00h",
+    "sport": "Schwimmen",
+    "duration": "1h 00min",
+    "distance_raw": "2000m",
+    "distance_clean": "2000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400 EIN 88%\n2 x (4x50* Kraul P:20 sec 104%/88%, 88%/104%, 88%, 104%\n, 3x100 Kraul P:15 sec, 92%\n200Kraul Arme Paddles 95%)\n*1. 25schnell/25locker, 2. 25locker/25schnell, 3.locker, 4.schnell) 45sec Serienpause\n200 AUS 88%"
+  },
+  {
+    "index": 49,
+    "title": "Lagen, Tempovariation",
+    "sport": "Schwimmen",
+    "duration": "1h 24min",
+    "distance_raw": "2800m",
+    "distance_clean": "2800m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n200m Einschwimmen\n4x100m Lagen Beine - ohne Brett (alle 25m Wechsel) 30'' Pause\n200m Kraulschwimmen GA1\n4x50m Lagen - Wechsel alle 12.5m, 30'' Pause\n200m Kraulschwimmen GA1\n4x200m (100m Kraul Arme GA1 + 50m Beine + Kraul GA2), 20'' Pause\n4x50m (25m Tauchen + 25m locker), 30'' Pause\n4x50m (25m Sprint + 25m locker), 30'' Pause\n200m Beinschlag\n200m Ausschwimmen"
+  },
+  {
+    "index": 50,
+    "title": "Lange GA1 Technik Pyramide",
+    "sport": "Schwimmen",
+    "duration": "2h 01min",
+    "distance_raw": "4000m",
+    "distance_clean": "4000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 EIN\n8x50 25 technische Übung/25 Kr: 1.+2. Kraul Beine ohne Brett, 3.+4. Sculling/Scheibenwischer, 5.+6. Abschlag, 7.+8. Faust P20sec\n4x50 Kraul 25 Sprint/25 easy P30sec\n50-100-150-200-150-100-50 Kraul GA1 P20sec\n50-100-150-200-150-100-50 Kraul Arme GA1 P20sec\n50-100-150-200-150-100-50 Kraul Arme Paddles GA1 P20sec\n100 easy\n4x50 Kraul 12,5 Sprint/37,5 easy P30sec\n200 AUS\n4000m"
+  },
+  {
+    "index": 51,
+    "title": "Lange GA1 Treppe",
+    "sport": "Schwimmen",
+    "duration": "1h 37min",
+    "distance_raw": "3300m",
+    "distance_clean": "3300m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400m Einschwimmen, P:20\n4 x 200 Meter:\n1. Beine, P:20,\n2. Kraul, P:20,\n3. Kraul Arme mit Pullbouy, P:20\n4. Kraul, P:20\nPyramide:\n100, 200, 300, 400 Meter Kraul; P: 20\ndann 300, 200, 100 Meter Kraularme; P: 20\n6 x 50 Meter Kraul: 10 Züge Maximal, Rest locker; P: 30\n200 Meter Ausschwimmen"
+  },
+  {
+    "index": 52,
+    "title": "Mittel GA1 Technik Pyramide",
+    "sport": "Schwimmen",
+    "duration": "1h 28min",
+    "distance_raw": "2900m",
+    "distance_clean": "2900m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 EIN\n8x50 25 technische Übung/25 Kr: 1.+2. Kraul Beine ohne Brett, 3.+4. Sculling/Scheibenwischer, 5.+6. Abschlag, 7.+8. Faust P20sec\n4x50 Kraul 25 Sprint/25 easy P30sec\n50-100-150-200-150-100-50 Kraul GA1 P20sec\n50-100-150-200-150-100-50 Kraul Arme GA1 P20sec\n200 AUS\n2900m"
+  },
+  {
+    "index": 53,
+    "title": "Openwater Streckencheck",
+    "sport": "Schwimmen",
+    "duration": "0h 23min",
+    "distance_raw": "850m",
+    "distance_clean": "850m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\nKurze Streckenüberprüfung des Schwimmkurses - solltest du noch nicht am Wettkampfort sein, dann probiere es im Freibad mit Neoprenanzug (wenn du mit einem schwimmen wirst) oder in einem nahegelegenen See. Während des kurzen Schwimmens, baue 3-4 Anläufe mit absichtlich hoher Zugfrequenz ein."
+  },
+  {
+    "index": 54,
+    "title": "Recovery Set kurz",
+    "sport": "Schwimmen",
+    "duration": "1h 12min",
+    "distance_raw": "2400m",
+    "distance_clean": "2400m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300m Einschwimmen\n2 Runden von: 2x50m Kraul Beine, 5x100m Kraul, 200m Kraul/Arme. Alles in GA1. Pause: 15 Sekunden zwischen den Einheiten und 30 Sekunden Pause nach jeder Runde.\n100m Locker Schwimmen\n4x50m mit 10 vollen Kraulzügen, Rest locker. Pause: 20 Sekunden\n200m Ausschwimmen"
+  },
+  {
+    "index": 55,
+    "title": "Recovery Set lang",
+    "sport": "Schwimmen",
+    "duration": "1h 57min",
+    "distance_raw": "3m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 Meter einschwimmen\n4 Serien mit je:\n- 2x 50 Meter Kraul Beine,\n- 2x 100 Meter Kraul,\n- 2x 150 Meter Kraul Arme,\n- 200 Meter im Wechsel zwischen 50 Meter Rücken und Kraul\nAlle Schwimmeinheiten im GA1 Tempo. Pause zwischen den Einheiten: 15 Sekunden, plus eine Pause von 30 Sekunden zwischen den Serien.\n100 Meter locker schwimmen\n4x 50 Meter: Die ersten 10 Züge Kraul in voller Kraft, der Rest locker. Pause: 20 Sekunden\n200 Meter ausschwimmen."
+  },
+  {
+    "index": 56,
+    "title": "Restday Set",
+    "sport": "Schwimmen",
+    "duration": "1h 28min",
+    "distance_raw": "3000m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 Meter Einschwimmen, P:20\n6x100 Meter Kraul: 50 Meter Technikübung, 50 Meter locker, P:15\n4x200 Meter Kraul: 150 Meter locker, 50 Meter Steigerung, P:20\n4x150 Meter Kraul: 50 Meter Steigerung, 100 Meter locker, P:15\n4x100 Meter Kraul-Arme mit Paddles locker, P:15\n300 Meter Ausschwimmen"
+  },
+  {
+    "index": 57,
+    "title": "Schwelle 8x50, 8x100, 8x50",
+    "sport": "Schwimmen",
+    "duration": "2h 00min",
+    "distance_raw": "4100m",
+    "distance_clean": "4100m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n400m Einschwimme, P:20\n4x100m Kurzflossen: 50m Abschlag/50m Kraul Steigerung, P:20\n8x50m Kraul Schwelle, P:15\n400m Kraul Arme locker, P:20\n8x100m Kraul Schwelle, P:20\n400m mit Flossen, im Wechsel 50m Rücken/50m Kraul locker, P:20\n8x50m Kraul Schwelle, P:15\n400m Kraul mit Paddles, P:30\n100m locker, P:20\n4x50m Kraul mit 10 Zügen voller Leistung, Rest locker, P:20\n200m Ausschwimmen"
+  },
+  {
+    "index": 58,
+    "title": "VO2max: *25/50er 3x6x25Sprintserie",
+    "sport": "Schwimmen",
+    "duration": "1h 13min",
+    "distance_raw": "2350m",
+    "distance_clean": "2350m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 m Einschwimmen mit Flossen\n4x50 m Beinschlag mit Brett: 25 m Kraulbeinschlag im Sprint, 25 m Beinschlag beliebige Schwimmart im gemütlichen Tempo. Pause: 30 Sekunden.\n4x25 m Kraul mit Flossen, progressiv gesteigert - die letzten 10 m mit maximaler Zugfrequenz. Pause: 30 Sekunden.\n50 Rücken entspannt\n6x25 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 15 Sekunden.\n200 m Kraul Arme entspannt.\n6x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 15 Sekunden.\n200 m Kraul entspannt.\n6x25 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 15 Sekunden.\n200 m Kraul Arme entspannt.\n300 m Ausschwimmen.\nFokus: Grundlagentraining und VO2max. Schwimme bei den 50ern deine gleichmäßig beste Pace, so dass jeder 50er gleich schnell ist. Die Serienpause ist maximal locker!"
+  },
+  {
+    "index": 59,
+    "title": "VO2max: *25/50er 3x8x25/50Sprintserie",
+    "sport": "Schwimmen",
+    "duration": "1h 19min",
+    "distance_raw": "2550m",
+    "distance_clean": "2550m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 m Einschwimmen mit Flossen\n4x50 m Beinschlag mit Brett: 25 m Kraulbeinschlag im Sprint, 25 m Beinschlag beliebige Schwimmart im gemütlichen Tempo. Pause: 30 Sekunden.\n4x25 m Kraul mit Flossen, progressiv gesteigert - die letzten 10 m mit maximaler Zugfrequenz. Pause: 30 Sekunden.\n50 Rücken entspannt\n6x25 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 15 Sekunden.\n200 m Kraul Arme entspannt.\n6x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 15 Sekunden.\n200 m Kraul entspannt.\n6x25 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 15 Sekunden.\n200 m Kraul Arme entspannt.\n300 m Ausschwimmen.\nFokus: Grundlagentraining und VO2max. Schwimme bei den 50ern deine gleichmäßig beste Pace, so dass jeder 50er gleich schnell ist. Die Serienpause ist maximal locker!"
+  },
+  {
+    "index": 60,
+    "title": "VO2max: *25er 3x6x25Sprintserie",
+    "sport": "Schwimmen",
+    "duration": "1h 05min",
+    "distance_raw": "2100m",
+    "distance_clean": "2100m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 m Einschwimmen mit Flossen\n4x50 m Beinschlag mit Brett: 25 m Kraulbeinschlag im Sprint, 25 m Beinschlag beliebige Schwimmart im gemütlichen Tempo. Pause: 30 Sekunden.\n4x25 m Kraul mit Flossen, progressiv gesteigert - die letzten 10 m mit maximaler Zugfrequenz. Pause: 30 Sekunden.\n50 Rücken entspannt\n6x25 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 15 Sekunden.\n200 m Kraul Arme entspannt.\n6x25 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 15 Sekunden.\n200 m Kraul entspannt.\n6x25 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 15 Sekunden.\n200 m Kraul Arme entspannt.\n200 m Ausschwimmen.\nFokus: Grundlagentraining und VO2max. Schwimme bei den 50ern deine gleichmäßig beste Pace, so dass jeder 50er gleich schnell ist. Die Serienpause ist maximal locker!"
+  },
+  {
+    "index": 61,
+    "title": "VO2max: *50er 3x6x50Sprintserie",
+    "sport": "Schwimmen",
+    "duration": "1h 33min",
+    "distance_raw": "3m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n600 m Einschwimmen\n6x50 m Beinschlag mit Brett: 25 m Kraulbeinschlag im Sprint, 25 m Beinschlag beliebige Schwimmart im gemütlichen Tempo. Pause: 30 Sekunden.\n4x25 m Kraul mit Flossen, progressiv gesteigert - die letzten 10 m mit maximaler Zugfrequenz. Pause: 30 Sekunden.\n6x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n200 m Kraul entspannt.\n6x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n200 m Kraul entspannt.\n6x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n400 m Kraul entspannt.\n300 m Ausschwimmen.\nFokus: Grundlagentraining und VO2max. Schwimme bei den 50ern deine gleichmäßig beste Pace, so dass jeder 50er gleich schnell ist. Die Serienpause ist maximal locker!"
+  },
+  {
+    "index": 62,
+    "title": "VO2max: *50er 3x6x50Sprintserie",
+    "sport": "Schwimmen",
+    "duration": "1h 33min",
+    "distance_raw": "3000m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n600 m Einschwimmen\n6x50 m Beinschlag mit Brett: 25 m Kraulbeinschlag im Sprint, 25 m Beinschlag beliebige Schwimmart im gemütlichen Tempo. Pause: 30 Sekunden.\n4x25 m Kraul mit Flossen, progressiv gesteigert - die letzten 10 m mit maximaler Zugfrequenz. Pause: 30 Sekunden.\n6x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n200 m Kraul entspannt.\n6x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n200 m Kraul entspannt.\n6x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n400 m Kraul entspannt.\n300 m Ausschwimmen.\nFokus: Grundlagentraining und VO2max. Schwimme bei den 50ern deine gleichmäßig beste Pace, so dass jeder 50er gleich schnell ist. Die Serienpause ist maximal locker!"
+  },
+  {
+    "index": 63,
+    "title": "VO2max: *50er 3x8x50Sprintserie",
+    "sport": "Schwimmen",
+    "duration": "1h 43min",
+    "distance_raw": "3m",
+    "distance_clean": "3000m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n600 m Einschwimmen\n6x50 m Beinschlag mit Brett: 25 m Kraulbeinschlag im Sprint, 25 m Beinschlag beliebige Schwimmart im gemütlichen Tempo. Pause: 30 Sekunden.\n4x25 m Kraul mit Flossen, progressiv gesteigert - die letzten 10 m mit maximaler Zugfrequenz. Pause: 30 Sekunden.\n8x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n200 m Kraul entspannt.\n8x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n200 m Kraul entspannt.\n8x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n400 m Kraul entspannt.\n300 m Ausschwimmen.\nFokus: Grundlagentraining und VO2max. Schwimme bei den 50ern deine gleichmäßig beste Pace, so dass jeder 50er gleich schnell ist. Die Serienpause ist maximal locker!"
+  },
+  {
+    "index": 64,
+    "title": "VO2max: *50er 3x8x50Sprintserie",
+    "sport": "Schwimmen",
+    "duration": "1h 43min",
+    "distance_raw": "3300m",
+    "distance_clean": "3300m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n600 m Einschwimmen\n6x50 m Beinschlag mit Brett: 25 m Kraulbeinschlag im Sprint, 25 m Beinschlag beliebige Schwimmart im gemütlichen Tempo. Pause: 30 Sekunden.\n4x25 m Kraul mit Flossen, progressiv gesteigert - die letzten 10 m mit maximaler Zugfrequenz. Pause: 30 Sekunden.\n8x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n200 m Kraul entspannt.\n8x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n200 m Kraul entspannt.\n8x50 m Kraul schnell (95% Intensität, also kontrollierter Sprint - von 1. bis 6. Durchgang möglichst gleich schnell). Pause: 30 Sekunden.\n400 m Kraul entspannt.\n300 m Ausschwimmen.\nFokus: Grundlagentraining und VO2max. Schwimme bei den 50ern deine gleichmäßig beste Pace, so dass jeder 50er gleich schnell ist. Die Serienpause ist maximal locker!"
+  },
+  {
+    "index": 65,
+    "title": "kurz GA1 50 / 100 / 50",
+    "sport": "Schwimmen",
+    "duration": "1h 00min",
+    "distance_raw": "1900m",
+    "distance_clean": "1900m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 EIN\n8x50 25 technische Übung/25 Kr: 1.+2. Kraul Beine ohne Brett, 3.+4. Sculling/Scheibenwischer, 5.+6. Abschlag, 7.+8. Faust P20sec\n4x50 Kraul 12,5 Sprint/37,5 easy P30sec\n4x100 Kraul GA1 P20sec\n8x50 Kraul Arme GA1 P15sec\n200 AUS\n1900m"
+  },
+  {
+    "index": 66,
+    "title": "kurze GA1 Technik Pyramide",
+    "sport": "Schwimmen",
+    "duration": "0h 58min",
+    "distance_raw": "1900m",
+    "distance_clean": "1900m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n300 EIN\n8x50 25 technische Übung/25 Kr: 1.+2. Kraul Beine ohne Brett, 3.+4. Sculling/Scheibenwischer, 5.+6. Abschlag, 7.+8. Faust P20sec\n4x50 Kraul 25 Sprint/25 easy P30sec\n50-100-150-200-150-100-50 Kraul GA1 P20sec\n200 AUS\n1900m"
+  },
+  {
+    "index": 67,
+    "title": "lang GA1 50 / 100 / 50",
+    "sport": "Schwimmen",
+    "duration": "1h 53min",
+    "distance_raw": "3700m",
+    "distance_clean": "3700m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 EIN\n8x50 25 technische Übung/25 Kr: 1.+2. Kraul Beine ohne Brett, 3.+4. Sculling/Scheibenwischer, 5.+6. Abschlag, 7.+8. Faust P20sec\n4x50 Kraul 12,5 Sprint/37,5 easy P30sec\n10x50 Kraul Arme Paddels GA1 P15sec\n10x100 Kraul GA1 P20sec\n10x50 Kraul Arme GA1 P15sec\n100 easy\n4x50 Kraul 15 Sprint/35 easy P30sec\n300 AUS"
+  },
+  {
+    "index": 68,
+    "title": "mittel GA1 50 / 100 / 50",
+    "sport": "Schwimmen",
+    "duration": "1h 29min",
+    "distance_raw": "2900m",
+    "distance_clean": "2900m",
+    "description": "class=\"blueprint-card-meta\" style=\"\">\n500 EIN\n8x50 25 technische Übung/25 Kr: 1.+2. Kraul Beine ohne Brett, 3.+4. Sculling/Scheibenwischer, 5.+6. Abschlag, 7.+8. Faust P20sec\n4x50 Kraul 12,5 Sprint/37,5 easy P30sec\n8x50 Kraul Arme Paddels GA1 P15sec\n8x100 Kraul GA1 P20sec\n8x50 Kraul Arme GA1 P15sec\n200 AUS"
+  }
+]

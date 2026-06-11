@@ -1,0 +1,318 @@
+% ─────────────────────────────────────────────────────────────
+%  RESTDAY SET  –  A5 Trainingskarte
+%  pdflatex – kein tcolorbox – passt auf 1 Seite
+% ─────────────────────────────────────────────────────────────
+\documentclass[a5paper,10pt]{article}
+\usepackage[a5paper, top=5mm, bottom=5mm, left=5mm, right=5mm]{geometry}
+\usepackage[default]{sourcesanspro}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{eso-pic}
+\usepackage{tikz}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% ── Farben ──────────────────────────────────────────────────
+\definecolor{waterblue}{RGB}{0,80,180}
+\definecolor{blockorange}{RGB}{215,105,0}
+\definecolor{blockgreen}{RGB}{0,125,50}
+\definecolor{speedred}{RGB}{180,0,0}
+\definecolor{blockdark}{RGB}{30,30,30}
+\definecolor{yellowbg}{RGB}{255,248,190}
+
+% ── Äußerer Rahmen via eso-pic ───────────────────────────────
+\AddToShipoutPictureBG{%
+  \begin{tikzpicture}[overlay, remember picture]
+    \draw[waterblue, line width=2.2pt, rounded corners=6pt]
+      ([xshift=2.2mm, yshift=2.2mm]current page.south west)
+      rectangle
+      ([xshift=-2.2mm, yshift=-2.2mm]current page.north east);
+  \end{tikzpicture}%
+}
+
+% ── swimblock: #1=Rahmenfarbe  #2=Titeltext links
+%              #3=Metainfo rechts  #4=Inhalt ──────────────────
+\newlength{\blkw}
+\newcommand{\swimblock}[4]{%
+  \setlength{\blkw}{\textwidth}%
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\fboxrule}{1.3pt}%
+  \fcolorbox{#1}{white}{%
+    \begin{minipage}[t]{\dimexpr\blkw - 2\fboxrule}%
+      \setlength{\fboxsep}{0pt}\setlength{\fboxrule}{0pt}%
+      \colorbox{#1}{%
+        \makebox[\dimexpr\blkw - 2\fboxrule][l]{%
+          \color{white}\bfseries\small\hspace{1.5mm}#2%
+          \hfill\normalfont\footnotesize#3\hspace{1.5mm}%
+        }%
+      }%
+      \\[-3pt]
+      \vspace{3mm}
+      \centering
+      #4%
+      \vspace{3mm}
+    \end{minipage}%
+  }%
+  \vspace{2.5mm}%
+}
+
+% ── Ausschwimmen-Box (gelber Hintergrund) ────────────────────
+\newcommand{\ausblock}[3]{%
+  \setlength{\blkw}{\textwidth}%
+  \setlength{\fboxsep}{0pt}%
+  \setlength{\fboxrule}{1.3pt}%
+  \fcolorbox{#1}{yellowbg}{%
+    \begin{minipage}[t]{\dimexpr\blkw - 2\fboxrule}%
+      \setlength{\fboxsep}{0pt}\setlength{\fboxrule}{0pt}%
+      \colorbox{#1}{%
+        \makebox[\dimexpr\blkw - 2\fboxrule][l]{%
+          \color{white}\bfseries\small\hspace{1.5mm}#2%
+          \hfill\normalfont\footnotesize#3\hspace{1.5mm}%
+        }%
+      }%
+      \\[-3pt]
+      \vspace{3mm}
+      \centering
+      \Large\bfseries 300\,m locker — alle Lagen\\[2mm]
+      \small\normalfont
+      \begin{tabularx}{\dimexpr\blkw-2\fboxrule-4mm}{
+          >{\centering}X
+          @{\enspace$\to$\enspace}>{\centering}X
+          @{\enspace$\to$\enspace}>{\centering}X
+          @{\enspace$\to$\enspace}>{\centering}X
+          @{\enspace$\to$\enspace}>{\centering}X
+          @{\enspace$\to$\enspace}>{\centering\arraybackslash}X}
+        \bfseries EIN & \bfseries TECH & \bfseries AD\,I &
+        \bfseries AD\,II & \bfseries KRAFT & \bfseries AUS \\
+        300\,m & 600\,m & 800\,m & 600\,m & 400\,m & 300\,m
+      \end{tabularx}\\[2mm]
+      \bfseries\large
+      GESAMT: 3.000\,m
+      \enspace$\cdot$\enspace 1h\,28min
+      \enspace$\cdot$\enspace Load: 74
+      \enspace$\cdot$\enspace RPE: 4{,}9
+      \vspace{3mm}
+    \end{minipage}%
+  }%
+}
+
+% ════════════════════════════════════════════════════════════
+\begin{document}
+\begin{center}
+
+% ─── TITEL ──────────────────────────────────────────────────
+{\color{waterblue}\fontsize{19}{21}\selectfont\bfseries RESTDAY SET}\\[1mm]
+{\color{waterblue}\large\bfseries
+  3.000\,m \enspace$\cdot$\enspace 1h\,28min \enspace$\cdot$\enspace Schwimmen}
+
+\vspace{4mm}
+
+% ─── 1. EINSCHWIMMEN ────────────────────────────────────────
+\swimblock{waterblue}{EINSCHWIMMEN}{300\,m \textbar\ P: 20s}{%
+  \Large\bfseries 300\,m locker — alle Lagen\\[1.5mm]
+  \normalsize\normalfont\itshape Rhythmus finden, ankommen, Wasser spüren
+}
+
+% ─── 2. TECHNIK ─────────────────────────────────────────────
+\swimblock{blockorange}{TECHNIK — 50m Übung / 50m Kraul locker}{%
+  6\,$\times$\,100\,m \textbar\ P: 15s}{%
+  \footnotesize\normalfont
+  \begin{tabularx}{\dimexpr\textwidth-6mm}{XX}
+    \bfseries 1.\normalfont\ Technikübung & \bfseries 4.\normalfont\ Technikübung \\[1pt]
+    \bfseries 2.\normalfont\ Kraul locker & \bfseries 5.\normalfont\ Kraul locker \\[1pt]
+    \bfseries 3.\normalfont\ Technikübung & \bfseries 6.\normalfont\ Kraul locker \\
+  \end{tabularx}\\[1.5mm]
+  \small\itshape Fokus: sauberer Catch, bewusste Zugphase nach jeder Übungsbahn
+}
+
+% ─── 3. AUSDAUER I ──────────────────────────────────────────
+\swimblock{blockgreen}{AUSDAUER I — 150m locker + 50m Steigerung}{%
+  4\,$\times$\,200\,m \textbar\ P: 20s}{%
+  \Large\bfseries 4 $\times$ 200\,m Kraul\\[1.5mm]
+  \normalsize\normalfont\itshape
+  Fokus: gleichmässige Pace, langer Zug, 2.\,Hälfte nicht langsamer
+}
+
+% ─── 4. AUSDAUER II ─────────────────────────────────────────
+\swimblock{speedred}{AUSDAUER II — 50m Steigerung + 100m locker}{%
+  4\,$\times$\,150\,m \textbar\ P: 15s}{%
+  \Large\bfseries 4 $\times$ 150\,m Kraul\\[1.5mm]
+  \normalsize\normalfont\itshape
+  Fokus: hohe Armfrequenz in der Steigerung, danach sofort entspannen
+}
+
+% ─── 5. KRAFT / PADDLES ─────────────────────────────────────
+\swimblock{blockdark}{KRAFT — Kraul-Arme + Paddles locker}{%
+  4\,$\times$\,100\,m \textbar\ P: 15s}{%
+  \Large\bfseries 4 $\times$ 100\,m mit Paddles\\[1.5mm]
+  \normalsize\normalfont\itshape
+  Fokus: EVF — Ellbogen hoch, langer Catch, kein Kraft-Verlust am Ende des Zugs
+}
+
+% ─── 6. AUSSCHWIMMEN ────────────────────────────────────────
+\ausblock{waterblue}{AUSSCHWIMMEN}{300\,m \textbar\ alle Lagen}
+
+\end{center}
+\end{document}
+\documentclass[a5paper]{article}
+\usepackage[a5paper, margin=0.35cm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+\usepackage[default]{sourcesanspro}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{array}
+\pagestyle{empty}
+
+% ── Farben ──────────────────────────────────────────────────
+\definecolor{waterblue}{RGB}{0,80,180}
+\definecolor{blockorange}{RGB}{220,110,0}
+\definecolor{blockgreen}{RGB}{0,130,55}
+\definecolor{speedred}{RGB}{185,0,0}
+\definecolor{blockdark}{RGB}{30,30,30}
+\definecolor{yellowbg}{RGB}{255,248,195}
+
+% ── Hilfs-Makro: farbige Box mit Titel ──────────────────────
+% #1=Rahmenfarbe  #2=Titeltext (links)  #3=Metainfo (rechts)
+% #4=Breite  #5=Inhalt
+\newcommand{\swimblock}[5]{%
+  \begin{tikzpicture}
+    \node[
+      draw=#1, line width=1.4pt,
+      rounded corners=3.5pt,
+      fill=white,
+      inner sep=0pt,
+      minimum width=#4
+    ] {%
+      \begin{minipage}[t]{#4}
+        \vspace{0pt}
+        % ── Titelzeile ──
+        \begin{tikzpicture}[inner sep=0pt]
+          \node[
+            fill=#1, rounded corners=3.5pt,
+            minimum width=#4, minimum height=7mm,
+            align=flush left, text width=#4-4mm
+          ] {\hspace{2mm}\color{white}\bfseries\normalsize #2%
+             \hfill\color{white}\normalfont\small #3\hspace{2mm}};
+        \end{tikzpicture}%
+        \vspace{2mm}
+        \begin{center}
+          #5
+        \end{center}
+        \vspace{2mm}
+      \end{minipage}
+    };
+  \end{tikzpicture}%
+}
+
+\begin{document}
+\begin{center}
+\begin{tikzpicture}
+% ── Äußerer Rahmen ──────────────────────────────────────────
+\node[
+  draw=waterblue, line width=2.2pt,
+  rounded corners=7pt,
+  minimum width=13.2cm,
+  minimum height=19.2cm,
+  fill=white
+] (card) {};
+
+% ── Inhalt ──────────────────────────────────────────────────
+\node[anchor=north, yshift=-4mm] at (card.north) {%
+  \begin{minipage}[t]{12.5cm}
+    \centering
+
+    % ─── TITEL ────────────────────────────────────────────
+    \vspace{1mm}
+    {\color{waterblue}\fontsize{21}{23}\selectfont\bfseries RESTDAY SET}\\[0.5mm]
+    {\color{waterblue}\large\bfseries
+      3.000\,m \enspace$\cdot$\enspace 1h\,28min \enspace$\cdot$\enspace Schwimmen}
+    \vspace{2.5mm}
+
+    % ─── 1. EINSCHWIMMEN ──────────────────────────────────
+    \swimblock{waterblue}{EINSCHWIMMEN}{300\,m \textbar\ P: 20s}{12.5cm}{%
+      \large\bfseries 300\,m locker — alle Lagen\\[1mm]
+      \small\normalfont\itshape Rhythmus finden, Wasser spüren, ankommen%
+    }
+    \vspace{1.8mm}
+
+    % ─── 2. TECHNIK ───────────────────────────────────────
+    \swimblock{blockorange}{TECHNIK — 50m Übung / 50m Kraul}{6\,$\times$\,100\,m \textbar\ P: 15s}{12.5cm}{%
+      \small\normalfont
+      \begin{tabular}{@{}p{5.8cm}p{5.8cm}@{}}
+        \bfseries 1.\normalfont\ Kraulschwimmen Technik & \bfseries 4.\normalfont\ Kraulschwimmen Technik \\[0.5mm]
+        \bfseries 2.\normalfont\ Kraulschwimmen locker  & \bfseries 5.\normalfont\ Kraulschwimmen locker  \\[0.5mm]
+        \bfseries 3.\normalfont\ Kraulschwimmen Technik & \bfseries 6.\normalfont\ Kraulschwimmen locker  \\
+      \end{tabular}\\[1.5mm]
+      \itshape Fokus: sauberer Catch nach jeder Technikbahn%
+    }
+    \vspace{1.8mm}
+
+    % ─── 3. AUSDAUER I ────────────────────────────────────
+    \swimblock{blockgreen}{AUSDAUER I — 150m locker + 50m Steig.}{4\,$\times$\,200\,m \textbar\ P: 20s}{12.5cm}{%
+      \Large\bfseries 4 $\times$ 200\,m Kraul\\[1mm]
+      \small\normalfont\itshape Fokus: gleichmässige Pace, langer Zug,
+      2.\,Hälfte nicht langsamer werden%
+    }
+    \vspace{1.8mm}
+
+    % ─── 4. AUSDAUER II ───────────────────────────────────
+    \swimblock{speedred}{AUSDAUER II — 50m Steig. + 100m locker}{4\,$\times$\,150\,m \textbar\ P: 15s}{12.5cm}{%
+      \Large\bfseries 4 $\times$ 150\,m Kraul\\[1mm]
+      \small\normalfont\itshape Fokus: hohe Armfrequenz in der Steigerung,
+      danach sofort entspannen%
+    }
+    \vspace{1.8mm}
+
+    % ─── 5. KRAFT / PADDLES ───────────────────────────────
+    \swimblock{blockdark}{KRAFT — Kraul-Arme + Paddles locker}{4\,$\times$\,100\,m \textbar\ P: 15s}{12.5cm}{%
+      \Large\bfseries 4 $\times$ 100\,m mit Paddles\\[1mm]
+      \small\normalfont\itshape Fokus: EVF — Ellbogen hoch, langer Catch,
+      kein Kraft-Verlust am Ende des Zugs%
+    }
+    \vspace{1.8mm}
+
+    % ─── 6. AUSSCHWIMMEN + ÜBERSICHT ──────────────────────
+    \begin{tikzpicture}
+      \node[
+        draw=waterblue, line width=1.4pt,
+        rounded corners=3.5pt,
+        fill=yellowbg,
+        inner sep=0pt,
+        minimum width=12.5cm
+      ] {%
+        \begin{minipage}[t]{12.5cm}
+          \vspace{0pt}
+          \begin{tikzpicture}[inner sep=0pt]
+            \node[fill=waterblue, rounded corners=3.5pt,
+                  minimum width=12.5cm, minimum height=7mm, align=flush left,
+                  text width=12.1cm]
+              {\hspace{2mm}\color{white}\bfseries\normalsize AUSSCHWIMMEN%
+               \hfill\color{white}\normalfont\small 300\,m locker — alle Lagen\hspace{2mm}};
+          \end{tikzpicture}
+          \vspace{2mm}
+          \begin{center}
+            \small\normalfont
+            \begin{tabular}{c@{\enspace$\to$\enspace}c@{\enspace$\to$\enspace}c@{\enspace$\to$\enspace}c@{\enspace$\to$\enspace}c@{\enspace$\to$\enspace}c}
+              \bfseries EIN & \bfseries TECH & \bfseries AD\,I &
+              \bfseries AD\,II & \bfseries KRAFT & \bfseries AUS \\
+              300\,m & 600\,m & 800\,m & 600\,m & 400\,m & 300\,m
+            \end{tabular}\\[2mm]
+            \bfseries\normalsize
+            GESAMT: 3.000\,m \enspace$\cdot$\enspace
+            1h\,28min \enspace$\cdot$\enspace
+            Load: 74 \enspace$\cdot$\enspace
+            RPE\,\O: 4{,}9
+          \end{center}
+          \vspace{2mm}
+        \end{minipage}
+      };
+    \end{tikzpicture}
+
+  \end{minipage}
+};
+\end{tikzpicture}
+\end{center}
+\end{document}

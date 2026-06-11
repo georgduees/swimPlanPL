@@ -1,0 +1,187 @@
+% ═══════════════════════════════════════════════════════════════════
+% Trainingskarte mit Zone-Farben (Abschnitte farbcodiert)
+% A6-Format, farbenblind-sicher mit Graustufenfallback
+% ═══════════════════════════════════════════════════════════════════
+
+\documentclass[a6paper, 10pt]{article}
+\usepackage[margin=3mm, top=4mm, bottom=4mm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[german]{babel}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{ifthen}
+\usepackage{array}
+
+\usetikzlibrary{shapes, arrows, positioning}
+
+% ─── Zone-Farben: Konsistent, farbenblind-sicher ──────────────────
+% Basis: Kontrast + Lesbarkeit mit Schwimmbrille
+\definecolor{zone_ga1}{RGB}{70,130,180}      % Stahlblau (locker)
+\definecolor{zone_ga2}{RGB}{34,139,34}       % Waldgrün (moderat)
+\definecolor{zone_eb}{RGB}{184,134,11}       % Dunkelgoldenrod (Ausdauer)
+\definecolor{zone_schwelle}{RGB}{178,34,34}  % Dunkelrot (Schwelle)
+\definecolor{zone_vo2max}{RGB}{138,43,226}   % Blauviolett (sehr intensiv)
+\definecolor{zone_sprint}{RGB}{255,165,0}    % Orange (Sprint)
+\definecolor{zone_ka}{RGB}{139,69,19}        % Sattelbraun (Kraft)
+\definecolor{zone_recovery}{RGB}{135,206,250} % Himmelblau (Recovery)
+\definecolor{zone_restday}{RGB}{176,224,230} % Pulverblau (Restday)
+\definecolor{zone_unknown}{RGB}{200,200,200} % Grau (unbekannt)
+
+% Neutrale Farben für Header & Text
+\definecolor{darkblue}{RGB}{25,45,85}
+\definecolor{brightyellow}{RGB}{255,204,0}
+\definecolor{white}{RGB}{255,255,255}
+\definecolor{darktext}{RGB}{20,20,20}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% ─── Mapping Zone → Farbe ────────────────────────────────────────
+\newcommand{\zonecolor}[1]{%
+  \ifthenelse{\equal{#1}{GA1}}{\color{zone_ga1}}{}%
+  \ifthenelse{\equal{#1}{GA2}}{\color{zone_ga2}}{}%
+  \ifthenelse{\equal{#1}{EB}}{\color{zone_eb}}{}%
+  \ifthenelse{\equal{#1}{Schwelle}}{\color{zone_schwelle}}{}%
+  \ifthenelse{\equal{#1}{Schwelle}}{\color{zone_schwelle}}{}%
+  \ifthenelse{\equal{#1}{VO2max}}{\color{zone_vo2max}}{}%
+  \ifthenelse{\equal{#1}{Sprint}}{\color{zone_sprint}}{}%
+  \ifthenelse{\equal{#1}{KA}}{\color{zone_ka}}{}%
+  \ifthenelse{\equal{#1}{Recovery}}{\color{zone_recovery}}{}%
+  \ifthenelse{\equal{#1}{Restday}}{\color{zone_restday}}{}%
+}
+
+\newcommand{\workoutcard}[7]{%
+  % #1 = Workout-Index
+  % #2 = Titel
+  % #3 = Distanz
+  % #4 = Dauer
+  % #5 = Hauptzone
+  % #6 = Quote
+  % #7 = Segmente
+  
+  \begin{tikzpicture}[remember picture, overlay]
+    % Header-Bar
+    \fill[darkblue] (current page.north west) rectangle ([yshift=-15mm]current page.north east);
+    \node[anchor=north west, inner sep=2.5mm, text=white, font=\Large\bfseries] at (current page.north west) {#1};
+    \node[anchor=north east, inner sep=2.5mm, text=brightyellow, font=\small\bfseries] at (current page.north east) {#5};
+    
+    % Umrahmung
+    \draw[darkblue, line width=2.5pt] (current page.south west) rectangle (current page.north east);
+  \end{tikzpicture}
+  
+  \vspace{1mm}
+  {\Large\bfseries\color{darktext}#2}
+  
+  {\small\color{darkblue}\bfseries#3 · #4}
+  
+  \vspace{2mm}\noindent\hrulefill\vspace{1.5mm}
+  
+  % Segmente
+  {\footnotesize\color{darktext}#7}
+  
+  \vspace{1mm}\noindent\hrulefill\vspace{1mm}
+  
+  {\small\itshape\color{darkblue}#6}
+}
+
+\newcommand{\segment}[4]{%
+  % #1 = Nummer
+  % #2 = Distanz
+  % #3 = Beschreibung
+  % #4 = Zone für Farbcodierung
+  
+  \noindent
+  \makebox[5mm][l]{\textbf{\color{darkblue}#1.}}%
+  \makebox[20mm][l]{\textbf{#2}}%
+  {\zonecolor{#4}\makebox[50mm][l]{#3}}%
+  \textcolor{darkblue}{\small [\textbf{#4}]}%
+  \\[1.5pt]
+}
+
+\newcommand{\sectionheader}[2]{%
+  % #1 = Sektion-Name
+  % #2 = Zone der Sektion
+  
+  \vspace{0.5mm}
+  {\small\bfseries
+    \textcolor{darkblue}{▼ #1}
+    \quad
+    \zonecolor{#2}[\textbf{#2}]
+  }
+  \\[1mm]
+  \noindent\hrulefill\\[0.5mm]
+}
+
+\begin{document}
+
+\newpage
+% ═══════════════════════════════════════════════════════════════════
+% BEISPIEL 1: RESTDAY SET (Restday #8)
+% ═══════════════════════════════════════════════════════════════════
+
+\workoutcard{8}{RESTDAY SET}{3000m}{1h28min}{Restday}{%
+  Rest days are not lazy days — they're when your body says thank you.
+}{%
+  \sectionheader{Einschwimmen}{Recovery}
+  \segment{1}{300m}{Kraul locker alle Lagen}{Recovery}
+  
+  \sectionheader{Technik}{GA1}
+  \segment{2}{6×100m}{50m Übung + 50m Kraul}{GA1}
+  
+  \sectionheader{Ausdauer I}{GA1}
+  \segment{3}{4×200m}{Kraul gleichmässig}{GA1}
+  
+  \sectionheader{Ausdauer II}{GA2}
+  \segment{4}{4×150m}{Kraul + Steigerung}{GA2}
+  
+  \sectionheader{Kraft}{KA}
+  \segment{5}{4×100m}{Kraul mit Paddles}{KA}
+  
+  \sectionheader{Ausschwimmen}{Recovery}
+  \segment{6}{300m}{Kraul locker alle Lagen}{Recovery}
+}
+
+\newpage
+% ═══════════════════════════════════════════════════════════════════
+% BEISPIEL 2: VO2MAX Sprint
+% ═══════════════════════════════════════════════════════════════════
+
+\workoutcard{61}{VO2MAX SPRINT}{3200m}{1h05min}{VO2max}{%
+  Go as fast as you can — then go faster.
+}{%
+  \sectionheader{Einschwimmen}{Recovery}
+  \segment{1}{600m}{Locker einschwimmen}{Recovery}
+  
+  \sectionheader{Vorbereitung}{GA1}
+  \segment{2}{6×50m}{Beine Sprint + locker}{Sprint}
+  \segment{3}{4×25m}{Kraul progressiv gesteigert}{Sprint}
+  
+  \sectionheader{Sprint-Serien}{VO2max}
+  \segment{4}{3×(8×50m)}{6× Sprint / 2× locker}{VO2max}
+  
+  \sectionheader{Ausschwimmen}{Recovery}
+  \segment{5}{400m}{Locker Erholung}{Recovery}
+}
+
+\newpage
+% ═══════════════════════════════════════════════════════════════════
+% BEISPIEL 3: SCHWELLE Training
+% ═══════════════════════════════════════════════════════════════════
+
+\workoutcard{57}{SCHWELLE 8×50+100}{3400m}{1h12min}{Schwelle}{%
+  Your threshold is just a speed you haven't made comfortable yet.
+}{%
+  \sectionheader{Einschwimmen}{GA1}
+  \segment{1}{500m}{Locker einschwimmen}{GA1}
+  \segment{2}{6×50m}{Beine mit Brett}{GA1}
+  
+  \sectionheader{Hauptset}{Schwelle}
+  \segment{3}{8×50m}{Schwelle hart}{Schwelle}
+  \segment{4}{Pause}{2min locker}{Recovery}
+  \segment{5}{8×100m}{Schwelle kontrolliert}{Schwelle}
+  
+  \sectionheader{Ausschwimmen}{Recovery}
+  \segment{6}{500m}{Locker Erholung}{Recovery}
+}
+
+\end{document}

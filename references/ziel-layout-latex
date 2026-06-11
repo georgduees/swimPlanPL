@@ -1,0 +1,91 @@
+\documentclass[a4paper]{article}
+\usepackage[margin=0.2cm]{geometry} 
+\usepackage{tikz}
+\usepackage[default]{sourcesanspro}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox} 
+
+\definecolor{waterblue}{RGB}{0,80,180}
+\definecolor{round1orange}{RGB}{230,120,0}
+\definecolor{round2green}{RGB}{0,130,60}
+\definecolor{speedred}{RGB}{180,0,0}
+
+\pagestyle{empty} 
+
+\tcbset{
+    compactstyle/.style={
+        colback=white,
+        fonttitle=\bfseries\large,
+        center title,
+        top=0.6mm, bottom=0.6mm, left=1mm, right=1mm, boxsep=0mm,
+        toptitle=0.5mm, bottomtitle=0.5mm,
+        boxrule=1.2pt, arc=2mm, fontupper=\bfseries
+    }
+}
+
+\begin{document}
+\begin{center}
+\begin{tikzpicture}
+\node[draw, rounded corners=4mm, line width=1.5mm, minimum width=8.5cm, minimum height=17.0cm] (box) {
+    \begin{minipage}[t][16.4cm][t]{7.8cm}
+        \centering \vspace{1.5mm}
+        {\color{waterblue}\textbf{\LARGE 3.000m VARIANCE}}\\[1mm]
+
+        % 1. WARM-UP
+        \begin{tcolorbox}[compactstyle, colframe=waterblue, title={WARM-UP (300m)}]
+            \centering \Large 300m LOCKER \normalsize \\ 
+            \footnotesize \textit{Alle Lagen. Ankommen \& Wasser spüren.}
+        \end{tcolorbox}
+
+        % 2. TECHNIK - MEHR VARIANZ
+        \begin{tcolorbox}[compactstyle, colframe=round1orange, title={TECHNIK (6 \times 100m) [P: 20s]}]
+            \centering
+            \small 50m Übung / 50m Kraul Ganze Lage \\
+            \vspace{1mm}
+            \begin{tabular}{p{3.5cm} p{3.5cm}}
+            \footnotesize 1. Abschlag & \footnotesize 4. Einarmig Links \\
+            \footnotesize 2. Faustschwi. & \footnotesize 5. Einarmig Rechts \\
+            \footnotesize 3. Entenpaddeln & \footnotesize 6. Fingertippen \\
+            \end{tabular}
+            \vspace{1mm}
+            \par\noindent\rule{\textwidth}{0.5pt}
+            \footnotesize \textbf{Fokus:} \textit{Bewusster "Catch" nach jeder Übung.}
+        \end{tcolorbox}
+
+        % 3. AUSDAUER I
+        \begin{tcolorbox}[compactstyle, colframe=round2green, title={AUSDAUER I (800m)}]
+            \centering \Large 4 $\times$ 200m \textbf{@ 2:40} \\
+            \small (150m Lock. + 50m Steig.) \\
+            \footnotesize \textbf{Fokus:} \textit{Lange Gleitphase beibehalten.} \\
+            \colorbox{black}{\color{white}{\scriptsize \textbf{ �� DRINK }}}
+        \end{tcolorbox}
+
+        % 4. AUSDAUER II
+        \begin{tcolorbox}[compactstyle, colframe=speedred, title={AUSDAUER II (600m)}]
+            \centering \Large 4 $\times$ 150m \textbf{@ 2:40} \\
+            \small (50m Sprint + 100m Lock.) \\
+            \footnotesize \textbf{Fokus:} \textit{Hohe Frequenz im Sprint.} \\
+            \colorbox{black}{\color{white}{\scriptsize \textbf{ �� DRINK }}}
+        \end{tcolorbox}
+
+        % 5. KRAFT
+        \begin{tcolorbox}[compactstyle, colframe=black, title={KRAFT (400m)}]
+            \centering \Large 4 $\times$ 100m \normalsize [P: 20s] \\
+            \small Paddles + Pullbuoy \\
+            \footnotesize \textbf{Fokus:} \textit{Ellbogen bleibt oben (EVF).}
+        \end{tcolorbox}
+
+        \vfill
+        % ZITAT & COOL DOWN
+        \begin{tcolorbox}[colback=yellow!30, colframe=black, arc=2mm, boxsep=1mm, top=1mm, bottom=1mm]
+            \centering
+            \footnotesize \textit{„Wer kämpft, verliert gegen das Wasser.“} \\
+            \textbf{\Large 300m AUS} \\
+            \footnotesize \textbf{Uhr-Rhythmus:} :00 $\rightarrow$ :40 $\rightarrow$ :20
+        \end{tcolorbox}
+    \end{minipage}
+};
+\end{tikzpicture}
+\end{center}
+\end{document}
